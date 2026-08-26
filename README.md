@@ -18,9 +18,10 @@ Esse projeto foi desenvolvido com base nos meus estudos iniciais em Java. Durant
 
 ## Tecnologias utilizadas
 
+* Java
 * HTML
 * CSS
-* Java
+* JavaScript
 
 ---
 
